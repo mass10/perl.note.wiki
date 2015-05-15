@@ -14,4 +14,9 @@ cpan> o commit
 cpan> quit
 ```
 
+テストのために必要なパッケージを永続的にインストールするかどうかの選択を [yes] に固定する。
+
+```
+cpan> o conf build_requires_install_policy yes
+```
 
