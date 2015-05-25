@@ -10,7 +10,7 @@ CPAN モジュールをインストールしようとすると、「XXX とい�
 # cpan
 
 cpan> o conf prerequisites_policy follow
-cpan> o commit
+cpan> o conf commit
 cpan> quit
 ```
 
